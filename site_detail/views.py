@@ -2,33 +2,17 @@ from django.shortcuts import render
 from django.http import HttpResponse
 
 def home(request):
-    
-    context = {
-        
-    }
 
-    return render(request, "site_detail/home.html", context)
+    return render(request, "site_detail/home.html", context = {"title":"AboutMe --help"})
 
 def about(request):
     
-    context = {
-        
-    }
-
-    return render(request, "site_detail/about.html", context)
+    return render(request, "site_detail/about.html", context = {"title":"MyBlog --help"})
 
 def blog(request):
     
-    context = {
-        
-    }
-
-    return render(request, "site_detail/blog.html", context)
+    return render(request, "site_detail/blog.html", context = {"title":"ProductBlog --help"})
 
 def product(request):
     
-    context = {
-        
-    }
-
-    return render(request, "site_detail/product.html", context)
+    return render(request, "site_detail/product.html", context = {"title":"AvalableProduct --help"})
