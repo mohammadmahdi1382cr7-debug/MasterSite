@@ -1,5 +1,5 @@
-from django.contrib import admin
-from django.urls import path, include
+from django.urls import path
+from site_detail import views
 
 urlpatterns = [
     path('',views.home),
